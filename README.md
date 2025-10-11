@@ -1,43 +1,32 @@
-###Project Overview
-
+### Project Overview
 A wearable IoT device designed for real-time detection and management of Obstructive Sleep Apnea (OSA) using multiple physiological sensors and machine learning. The system monitors heart rate, ECG, SpO2, skin response, and body position to provide timely alerts and support positional therapy.
-Objective
+
+### Objective
 To develop an affordable, user-friendly wearable device that continuously monitors sleep-related physiological parameters and body position on an ESP32 platform, delivering real-time alerts through a cloud-based machine learning backend and a companion Android app.
-Key Features
-Continuous multi-sensor monitoring: ECG (AD8232), SpO2 (MAX30102), GSR sensor, and MPU6050 IMU for posture detection.
 
-Real-time wireless data transmission to Firebase Realtime Database.
+### Key Features
+- Continuous multi-sensor monitoring: ECG (AD8232), SpO2 (MAX30102), GSR sensor, and MPU6050 IMU for posture detection.
+- Real-time wireless data transmission to Firebase Realtime Database.
+- Cloud-based machine learning model for apnea event detection and sleep quality assessment.
+- Vibration motor for positional therapy alerts to encourage safer sleep postures.
+- Android app for live data visualization, alerts, and historical trends.
+- Secure Google Sign-In and Firebase authentication.
 
-Cloud-based machine learning model for apnea event detection and sleep quality assessment.
+### Technologies Used
+- Microcontroller: ESP32
+- Sensors: AD8232 ECG, MAX30102 Pulse Oximeter, MPU6050 IMU, GSR Sensor
+- Cloud Services: Firebase Realtime Database, Firebase Functions (serverless ML inference)
+- Mobile App: Android (Java/Kotlin)
+- Programming: C/C++ for firmware, Python for machine learning model training
 
-Vibration motor for positional therapy alerts to encourage safer sleep postures.
-
-Android app for live data visualization, alerts, and historical trends.
-
-Secure Google Sign-In and Firebase authentication.
-
-Technologies Used
-Microcontroller: ESP32
-
-Sensors: AD8232 ECG, MAX30102 Pulse Oximeter, MPU6050 IMU, GSR Sensor
-
-Cloud Services: Firebase Realtime Database, Firebase Functions (serverless ML inference)
-
-Results & Impact
+### Results & Impact
 The device achieves reliable real-time monitoring of sleep-related physiological signals and body posture, providing effective positional therapy through vibration alerts. It enables accessible, cost-effective sleep apnea screening and management at home, supporting telemedicine and improved health outcomes.
 
-Mobile App: Android (Java/Kotlin)
+### Future Work
+- Improve ML model accuracy with larger, diverse datasets.
+- Enhance app features with multi-language support and better UI/UX.
+- Integrate with additional health platforms and biosensors.
+- Add analytics for predictive health insights and long-term trend monitoring.
 
-Programming: C/C++ for firmware, Python for machine learning model training
-
-Future Work
-Improve ML model accuracy with larger, diverse datasets.
-
-Enhance app features with multi-language support and better UI/UX.
-
-Integrate with additional health platforms and biosensors.
-
-Add analytics for predictive health insights and long-term trend monitoring.
-
-Documentation & Reports
+### Documentation & Reports
 Full project report and technical documentation available in the repository.
