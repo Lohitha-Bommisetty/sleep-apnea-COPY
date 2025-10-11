@@ -1,4 +1,5 @@
 ###Project Overview
+
 A wearable IoT device designed for real-time detection and management of Obstructive Sleep Apnea (OSA) using multiple physiological sensors and machine learning. The system monitors heart rate, ECG, SpO2, skin response, and body position to provide timely alerts and support positional therapy.
 Objective
 To develop an affordable, user-friendly wearable device that continuously monitors sleep-related physiological parameters and body position on an ESP32 platform, delivering real-time alerts through a cloud-based machine learning backend and a companion Android app.
