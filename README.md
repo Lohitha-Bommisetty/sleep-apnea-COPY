@@ -30,3 +30,4 @@ The device achieves reliable real-time monitoring of sleep-related physiological
 
 ### Documentation & Reports
 Full project report and technical documentation available in the repository.
+- [Project Presentation (PPT)](https://github.com/Lohitha-Bommisetty/sleep-apnea-iot/blob/main/OSA_MONITORING_DEVICE.pptx)
