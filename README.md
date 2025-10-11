@@ -34,3 +34,8 @@ Full project report and technical documentation available in the repository.
   *(Note: Due to file size, the presentation cannot be viewed directly on GitHub but can be downloaded.)*
 - [Project Report (PDF)](https://github.com/Lohitha-Bommisetty/sleep-apnea-iot/blob/main/OSA_MONITORING_DEVICE_REPORT.pdf)
 
+### Source Code
+
+The full project code is available in the [CODE folder](https://github.com/Lohitha-Bommisetty/sleep-apnea-iot/tree/main/CODE) of this repository. It includes ESP32 codes and machine learning pipelines for sleep apnea monitoring.
+
+Feel free to explore the code, download, and build the project.
