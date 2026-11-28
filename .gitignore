@@ -53,3 +53,16 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Local secrets & environment variables
+secrets.h
+**/secrets.h
+.env
+.env.*
+!.env.example
+
+# Web dashboard dependencies & build output
+dashboard/node_modules/
+dashboard/dist/
+node_modules/
+dist/
